@@ -1,4 +1,62 @@
 /* CSS: หน้าตา สี ขนาด ตำแหน่ง */
 body {
   font-family: system-ui, sans-serif;
+  background:
+    radial-gradient(#f8bbd0 15%, transparent 16%) 0 0 / 40px 40px,
+    linear-gradient(#fce4ec, #f8bbd0);
+  color: #6d4c41;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+input {
+  padding: 8px;
+}
+
+.add-button {
+  margin-top: 8px;
+  padding: 8px 16px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.delete {
+  margin-left: 8px;
+  color: red;
+}
+
+ul {
+  text-align: left;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 60px;
+  right: 40px;
+  width: 120px;
+  height: 120px;
+  background: white;
+  border: 14px solid #f06292;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 10px;
+  right: 70px;
+  width: 28px;
+  height: 60px;
+  background: #f06292;
+  border-radius: 50% 50% 0 0;
+  box-shadow: 60px 0 0 #f06292;
+  pointer-events: none;
 }
